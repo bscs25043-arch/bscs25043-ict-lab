@@ -1,0 +1,316 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.topnav {
+  background-color: #333;
+  overflow: hidden;
+  width:1650px ;
+  margin-right: 30px;
+}
+.topnav .active :hover{
+  background-color: #050101;
+}
+.topnav a {
+    float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+.topnav a.active{
+  background-color: #04AA6D;
+  color: white;
+}
+.welcome{
+  margin-top: 30px;
+    font-size: 30px;
+    background-color: #04AA6D;
+    display: flex;
+    justify-content: center;   
+    width: 1600px;
+}
+.information{
+    color: bisque;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+.foot{
+  margin-top: 120px;
+  border-radius: 15px;
+  display: flex;
+  justify-items: center;
+    font-size: 22px;
+    background-color: #04AA6D;
+    height: 500px;
+    width: 1500px;
+}
+.us{ 
+  display: flex;
+  justify-content: center;
+    width: 80%;
+    max-width: 650px;
+    margin: 0 auto;
+}
+.name{
+    background-image: url(bscs25043_img2.jpg);
+    height: 950px;
+    width: 1530px ;
+    background-size:cover;
+}
+.name{
+    display: flex;
+    justify-content: center;
+}
+.store{
+    font-size: 65px;
+}
+.btn{
+  cursor: pointer;
+}
+
+
+.btn:hover{
+  background-color:#04AA6D;
+  transform: scale(1.3); 
+  transition: transform .3s ease;
+}
+.foot{
+  position: 0;
+}
+.info{
+  display: flex;
+  justify-content: center;
+  background-color: #04AA6D;
+  font-size: 30px;
+}
+.info{
+  margin-left: 120px;
+  margin: 120px;
+  border-radius: 15px;
+  box-shadow: 15px 20px ;
+  margin-top: 70px;
+  border: 20px; 
+  border-color: aqua;
+padding: 40px;
+
+}
+.face{
+  display: flex;
+  justify-content: center;
+  margin: 70px;
+}
+.insta{
+  display: flex;
+  justify-content: center;
+  margin: 70px;
+}
+.face :hover{
+  transform: scale(1.2);
+  transition: transform .5s ease;
+}
+.insta :hover{
+  transform: scale(1.2);
+  transition: transform .4s ease;
+}
+.linked{
+  display: flex;
+  justify-content: center;
+  margin: 70px;
+}
+.linked :hover{
+  transform: scale(1.17);
+  transition: transform .4s ease;
+}
+.on{
+  display: flex;
+  justify-content: center;
+}
+.gram{
+  display: flex;
+  justify-content: center;
+}
+.in{
+  display: flex;
+  justify-content: center;
+}
+.product{
+  display: flex;
+  justify-content: center;
+  margin: 80px;
+  background-image: url(bscs25043_img3.jpg);
+  height: 800px;
+  width: 1400px;
+  background-size: cover;
+}
+.btn{
+  display: flex;
+  justify-content: center;
+}
+.buttn{
+  display: flex;
+  justify-content: center;
+  margin-top: 550px;
+}
+.btn{
+  box-shadow: 5px 10px 12px;
+  border-radius: 20px ;
+  font-size: 35px;
+}
+.ter{
+  display: flex;
+  justify-content: center;
+}
+.foot{
+  display: flex;
+justify-content: center;
+}
+.welcome{
+  border-radius: 14px;
+  box-shadow: 5px 13px;
+}
+.phones{
+  padding: 20px;
+  margin-left: 400px;
+  margin-right: 400px;
+  display: flex;
+  justify-content: center;
+  background-color:#04AA6D
+}
+.phone1{
+  display: flex;
+  flex-wrap:nowrap;
+}
+.phone2{
+  display: flex;
+  flex-wrap: nowrap;
+}
+.text1{
+  background-color: rgb(14, 225, 158);
+  padding: 40px;
+  border-radius: 20px;
+}
+.text2{
+background-color: rgb(14, 225, 158);
+  padding: 40px;
+  border-radius: 20px;
+}
+.bnt :hover
+{
+  background-color:#04AA6D;
+  transform: scale(1.1);
+  transition: transform .3s ease;
+}
+.bnt{
+  display: flex;
+  justify-content: center;
+}
+.phone3{
+  display: flex;
+  flex-wrap: nowrap;
+}
+.text3{
+  background-color: rgb(14, 225, 158);
+  padding: 52px;
+  border-radius: 20px;
+}
+.phone4{
+  display: flex;
+  flex-wrap: nowrap;
+}
+.text4{
+  background-color: rgb(14, 225, 158);
+  padding: 52px;
+  border-radius: 20px;
+}
+.phone5{
+  display: flex;
+  flex-wrap: nowrap;
+}
+.text5{
+  background-color: rgb(14, 225, 158);
+  padding: 40px;
+  border-radius: 20px;
+}
+.phone6{
+  display: flex;
+  flex-wrap: nowrap;
+}
+.text6{ 
+  background-color: rgb(14, 225, 158);
+  padding: 40px;
+  border-radius: 20px;
+}
+.bnt{
+  display: flex;
+  justify-content: center;
+  height: 70px;
+  width : 340px;
+}
+.phone1name{
+  margin: 100px;
+}
+.phone2name{
+  margin:100px;
+}
+.phone3name{
+  margin: 100px;
+}
+.phone4name{
+  margin: 100px;
+}
+.phone5name{
+margin: 100px;
+}
+.phone6name{
+  margin: 100px;
+}
+.logos{
+  border-radius: 25px;
+  box-shadow: 10px 15px 13px;
+  background-color: #04AA6D;
+  border: 35px;
+  border-color: #050101;
+  margin: 250px;
+}
+.bnt{
+  border-radius: 30px;
+}
+.phone1 .tex1 :hover{
+  transform: scale(1.1);
+  transition: transform .1s ease-out;
+}
+.phone2 .text2 :hover{
+  transform: scale(1.1);
+  transition: transform .1s ease-out;
+}
+.phone3 .text3 :hover{
+  transform: scale(1.1);
+  transition: transform .1s ease-out;
+}
+.phone4 .text4 :hover{
+  transform: scale(1.1);
+  transition: transform .1s ease-out;
+}
+.phone5 .text5 :hover{
+  transform: scale(1.1);
+  transition: transform .1s ease-out;}
+  .forum{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  Form{
+    display: flex;
+    justify-content: center;
+  }
